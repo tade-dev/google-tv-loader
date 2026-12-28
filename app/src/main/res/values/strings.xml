@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Google TV Loader</string>
+    <string name="loader_content_description">Google TV loading animation</string>
+</resources>
