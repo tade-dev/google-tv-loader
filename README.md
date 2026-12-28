@@ -2,6 +2,10 @@
 
 A Jetpack Compose rebuild of the Google TV loading animation, themed with Material 3 Expressive.
 
+![Google TV loading animation running on an Android emulator](docs/google-tv-loader.gif)
+
+[Screen recording](docs/google-tv-loader.mp4)
+
 The original loop on the TV is a single colored circle that:
 
 1. Splits upward. The next Google color emerges from the top, a periwinkle companion fills the middle, and the previous color fades at the bottom.
